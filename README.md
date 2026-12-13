@@ -1,134 +1,102 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:9D00FF&height=260&section=header&text=TIAGO%20CARDOSO%20FERREIRA&fontSize=40&fontColor=00F0FF&animation=fadeIn&fontAlignY=35&desc=SYSTEM%20ONLINE%20-%20SOFTWARE%20%7C%20DADOS%20%7C%20REALIDADE%20IMERSIVA&descAlignY=55&descSize=16)
+![Tiago Cardoso Ferreira](https://capsule-render.vercel.app/api?type=waving&color=0:0b1430,60:1e3a8a,100:f97316&height=220&section=header&text=Tiago%20Cardoso%20Ferreira&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Produto%20%E2%80%A2%20Tecnologias%20imersivas%20%E2%80%A2%20IA%20aplicada&descAlignY=58&descSize=17&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Inicializando+perfil...;Estagiario+de+Software+e+IA+-+Orb+GovTech;Estudante+de+Sistemas+de+Informacao;Pesquisa+em+RV+e+Dados+-+PIBIC)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=F97316&center=true&vCenter=true&width=620&lines=Estagi%C3%A1rio+de+Software+e+IA+na+Orb+GovTech;Sistemas+de+Informa%C3%A7%C3%A3o+no+IF+Goiano;Do+problema+real+ao+produto+no+ar)](https://github.com/Tiago070)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tiago-cardoso-ferreira-6236b8208)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tiagocardoso1357@gmail.com)
-[![Lattes](https://img.shields.io/badge/Lattes-0B5394?style=for-the-badge&logo=googlescholar&logoColor=white)](http://lattes.cnpq.br/3050600083414822)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tiago070)
-
-</div>
-
-<br>
-
-## `> SOBRE_MIM.exe`
-
-```yaml
-localizacao: Ceres, Goiás - Brasil
-atuacao: Estagiário de Software e IA | Orb GovTech (desde nov/2026)
-formacao: Bacharelado em Sistemas de Informação (6º período) | IF Goiano - Campus Ceres
-previsao_conclusao: 2027/2
-vinculo_pesquisa: Núcleo de Estudos e Pesquisa em Tecnologia da Informação (NEPeTI)
-orientador: Prof. Me. Adriano Honorato Braga
-bolsa: PIBIC (2026-2027)
-foco: Software com IA aplicada, Dados, Realidade Virtual, Visão Computacional
-```
-
-Estagiário de Software e IA na Orb GovTech, onde analiso a operação de atendimento de clientes do setor público e trabalho com agentes de IA. No NEPeTI, faço pesquisa aplicada em tecnologias imersivas e dados, com trabalhos no Computer on the Beach, EduComp, CLEI, SVR e ERI-GO. Também atuo como tutor de robótica, impressão 3D e realidade virtual em oficinas do IF Goiano e do Pronatec Empreender.
-
-<br>
-
-## `> TECH_STACK`
-
-<div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=python,java,cpp,js,php,html,css,mysql,git,github,docker,arduino,vscode,figma&theme=dark)](https://skillicons.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1e3a8a?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tiago-cardoso-ferreira-6236b8208)
+[![Lattes](https://img.shields.io/badge/Lattes-1e3a8a?style=for-the-badge&logo=googlescholar&logoColor=white)](http://lattes.cnpq.br/3050600083414822)
+[![E-mail](https://img.shields.io/badge/E--mail-f97316?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tiagocardoso1357@gmail.com)
 
 </div>
 
-**Tecnologias imersivas e maker:** WebXR/A-Frame, Realidade Virtual (Meta Quest 2), YOLO (visão computacional), Arduino, modelagem e impressão 3D (Cura)
+### Oi, eu sou o Tiago 👋
 
-**Dados:** consultas SQL (MySQL/PostgreSQL), modelagem de dados, Python para tratamento e análise de dados, organização de dados
+Estudo Sistemas de Informação no IF Goiano, Campus Ceres, e sou estagiário de Software e IA na Orb GovTech, onde analiso a operação de atendimento de clientes do setor público e trabalho com agentes de IA.
 
-**Engenharia de software:** engenharia de requisitos, versionamento Git/GitHub, metodologias ágeis (Scrum/Kanban)
-
-<br>
-
-## `> FERRAMENTAS`
-
-<div align="center">
-
-![VSCode](https://img.shields.io/badge/-VS%20Code-05122A?style=flat-square&logo=visualstudiocode)
-![Figma](https://img.shields.io/badge/-Figma-05122A?style=flat-square&logo=figma)
-![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat-square&logo=docker)
-![GoogleWorkspace](https://img.shields.io/badge/-Google%20Workspace-05122A?style=flat-square&logo=googleworkspace)
-![MicrosoftOffice](https://img.shields.io/badge/-Microsoft%20Office-05122A?style=flat-square&logo=microsoftoffice)
-![Canva](https://img.shields.io/badge/-Canva-05122A?style=flat-square&logo=canva)
-![Jira](https://img.shields.io/badge/-Jira-05122A?style=flat-square&logo=jira)
-![Trello](https://img.shields.io/badge/-Trello-05122A?style=flat-square&logo=trello)
-
-</div>
+O que eu mais gosto de fazer é pegar um problema real, decidir o que vale a pena construir, colocar no ar e testar com gente de verdade. Foi assim com um tour 360° testado por mais de 200 pessoas, com um app que transforma dados da NASA em som para quem não enxerga e com sites para pequenos negócios da minha região.
 
 <br>
 
-## `> PROJETOS`
+## 🚀 Projetos em destaque
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### [GrãoVision](https://github.com/Tiago070/grao-vision)
+### 🥽 [ImersaLab](https://tiago070.github.io/imersalab2/)
+Plataforma aberta de tours virtuais 360° em WebXR, com áudio-guia e modo VR, para divulgação científica.
 
-**Classificador YOLO11-cls de soja**
-
-96% de acurácia Top-1 sobre 5.513 imagens em 5 classes. Apresentado no AgroStartup 2026 (SENAR/SEBRAE Goiás).
-
-`Python` `YOLO` `Visão Computacional`
-
-</td>
-<td width="33%" valign="top">
-
-### [ImersaLab / ImmersIF](https://tiago070.github.io/imersalab2/)
-
-**Tour virtual 360 em WebXR**
-
-SUS score 88.65, média heurística 4.68/5.0. Testado com mais de 200 usuários. Registro de software no INPI em andamento, em coautoria com Prof. Adriano Honorato Braga, titularidade IF Goiano.
+**Resultado:** mais de 200 usuários testaram, SUS 88,65. Publicado nos anais do SVR 2026 e no CLEI 2025.
 
 `WebXR` `A-Frame` `JavaScript`
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### Evolução dos Cursos de Computação no Brasil
+### 🌍 [Ecos da Terra](https://tiago070.github.io/nucleo404-earth-jukebox/)
+App web que transforma visualizações oficiais da NASA em som, voz e vibração para pessoas cegas ou com baixa visão. Liderei a equipe Núcleo404.
 
-**Pesquisa PIBIC 2026-2027**
+**Resultado:** 3º lugar local e Global Nominee no NASA Space Apps Challenge 2026.
 
-Análise da oferta de cursos de graduação em Computação no Brasil usando microdados do Censo da Educação Superior do INEP (2001-2024), tratados com SQL e Python. Submissão alvo: EduComp, WEI CSBC.
+`Web Audio` `Web Speech` `Acessibilidade`
 
-`SQL` `Python` `Dados Públicos`
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌱 [GrãoVision](https://github.com/Tiago070/grao-vision)
+Classificador de qualidade de grãos de soja com visão computacional.
+
+**Resultado:** 96% de acurácia Top-1 em 5.513 imagens e 5 classes. Apresentado no AgroStartup 2026.
+
+`Python` `YOLO11` `Visão computacional`
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ [Escudo Pix](https://github.com/Tiago070/escudo-pix)
+App Android offline que simula golpes por mensagem para treinar pessoas idosas, com foco em acessibilidade.
+
+**Resultado:** app completo e funcional, com seis cenários de treino e testes automatizados. Apresentado na disciplina de Dispositivos Móveis.
+
+`Flutter` `Dart` `SQLite`
 
 </td>
 </tr>
 </table>
 
-<br>
-
-## `> OBJETIVOS_ATUAIS`
-
-```bash
-tiago@if-goiano:~$ status --atual
-
-[x] Estágio em Software e IA na Orb GovTech
-[x] PIBITI concluído (2024-2026): ImersaLab
-[x] Pesquisa PIBIC: evolução dos cursos de Computação no Brasil
-[x] GrãoVision migrado para repositório estruturado
-[ ] Certificação de inglês EF SET
-
-tiago@if-goiano:~$ _
-```
+**Também:** sites desenhados com dois pequenos negócios reais no programa IF Mais Empreendedor, do levantamento de requisitos ao design aprovado pelos clientes ([floricultura](https://tiago070.github.io/jardinsdasflores/) e [presentes personalizados](https://tiago070.github.io/lfpersonalizados/)) e pesquisa PIBIC sobre a evolução dos cursos de Computação no Brasil com microdados do INEP.
 
 <br>
 
-## `> CONECTAR`
+## 🧰 Ferramentas
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tiago-cardoso-ferreira-6236b8208)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tiagocardoso1357@gmail.com)
-[![Lattes](https://img.shields.io/badge/Lattes-0B5394?style=for-the-badge&logo=googlescholar&logoColor=white)](http://lattes.cnpq.br/3050600083414822)
+[![Skills](https://skillicons.dev/icons?i=python,js,html,css,mysql,postgres,php,java,cpp,flutter,linux,docker,git,figma,arduino&perline=8)](https://skillicons.dev)
+
+![Jira](https://img.shields.io/badge/Jira-1e3a8a?style=flat-square&logo=jira&logoColor=white)
+![Meta Quest](https://img.shields.io/badge/Meta%20Quest-1e3a8a?style=flat-square&logo=meta&logoColor=white)
+![Impressão 3D](https://img.shields.io/badge/Impressão%203D-f97316?style=flat-square&logo=ultimaker&logoColor=white)
+![Drones](https://img.shields.io/badge/Drones%20e%20imagens%20360°-f97316?style=flat-square&logo=dji&logoColor=white)
+![IA generativa](https://img.shields.io/badge/Desenvolvimento%20com%20IA-f97316?style=flat-square&logo=anthropic&logoColor=white)
 
 </div>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:9D00FF,50:203A43,100:0F2027&height=120&section=footer)
+<br>
+
+## 📍 Agora
+
+- 💼 Estágio de Software e IA na Orb GovTech
+- 🔬 Pesquisa PIBIC (2026 a 2027): evolução dos cursos de Computação no Brasil, em andamento
+- 🎓 Presidente do Centro Acadêmico de Sistemas de Informação (CASI)
+- 🧪 Pesquisa no NEPeTI, com trabalhos no Computer on the Beach, EduComp, CLEI, SVR e ERI-GO
+- 🗣️ Próxima meta: certificação de inglês EF SET
+
+<div align="center">
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:f97316,40:1e3a8a,100:0b1430&height=110&section=footer)
+
+</div>
